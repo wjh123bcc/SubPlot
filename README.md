@@ -1,4 +1,5 @@
 # SubPlot
+一个计算订阅费用的工具，解决生活中复杂的分段计费问题，并在用户提供订阅时间的情况下，提供最优解。
 
 SubPlot compares subscription costs over time, including introductory pricing, renewals, billing periods, free months, and deductions. Plans are stored locally in the browser.
 
